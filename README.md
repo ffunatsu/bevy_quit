@@ -16,12 +16,12 @@ fn main() {
         .add_plugins(
             QuitPlugin::default() // default will add C-q
                 .add_key_binding(KeyCode::Escape)
-                .add_key_binding((KeyCode::ControlLeft, KeyCode::W))
+                .add_key_binding((KeyCode::ControlLeft, KeyCode::KeyW))
                 .add_key_binding(vec![
                     KeyCode::ControlLeft,
                     KeyCode::ShiftLeft,
                     KeyCode::AltLeft,
-                    KeyCode::C,
+                    KeyCode::KeyC,
                 ]),
         )
         .run();
@@ -30,16 +30,13 @@ fn main() {
 
 ## Versions
 
-| bevy  | bevy_quit           |
-|-------|---------------------|
-| 0.19  | 0.8                 |
-| 0.18  | 0.7                 |
-| 0.17  | 0.6                 |
-| 0.16  | 0.5                 |
-| 0.15  | 0.4                 |
-| 0.14  | 0.3                 |
-| 0.13  | 0.2                 |
-| 0.12  | 0.1                 |
+| bevy          | bevy_quit |
+|---------------|-----------|
+| >=0.17,<=0.19 | 0.5.0     |
+| 0.16          | 0.4       |
+| >=0.14,<=0.15 | 0.3.1     |
+| 0.13          | 0.2       |
+| 0.12          | 0.1       |
 
 ## Contributing
 
